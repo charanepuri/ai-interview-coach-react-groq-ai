@@ -1,0 +1,44 @@
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+
+import Home from "./pages/Home";
+import Interview from "./pages/Interview";
+import Results from "./pages/Results";
+import NotFound from "./pages/NotFound";
+
+function App() {
+
+    return (
+
+        <BrowserRouter>
+
+            <Routes>
+
+                <Route
+                    path="/"
+                    element={<Home />}
+                />
+
+                <Route
+                    path="/interview"
+                    element={<Interview />}
+                />
+
+                <Route
+                    path="/results"
+                    element={<Results />}
+                />
+
+                <Route
+                    path="*"
+                    element={<NotFound />}
+                />
+
+            </Routes>
+
+        </BrowserRouter>
+
+    );
+
+}
+
+export default App;

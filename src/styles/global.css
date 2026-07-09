@@ -1,0 +1,65 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:var(--font-family);
+    background:var(--background-color);
+    color:var(--text-color);
+    line-height:1.6;
+    transition: background-color .3s ease, color .3s ease;
+
+}
+
+a{
+
+    text-decoration:none;
+    color:inherit;
+
+}
+
+ul{
+
+    list-style:none;
+
+}
+
+img{
+
+    max-width:100%;
+    display:block;
+
+}
+
+button{
+
+    cursor:pointer;
+    border:none;
+    outline:none;
+    font-family:inherit;
+
+}
+
+input,
+select,
+textarea{
+
+    font-family:inherit;
+    outline:none;
+
+}
+
+section{
+
+    padding:80px 20px;
+
+}
