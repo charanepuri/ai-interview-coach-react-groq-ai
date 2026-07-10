@@ -1,3 +1,5 @@
+import documentationPDF from "../assets/documentation.pdf";
+
 export const SITE_CONFIG = {
   github: "https://github.com/charanepuri",
 
@@ -8,12 +10,12 @@ export const SITE_CONFIG = {
 
     react: "https://charan-react-portfolio.vercel.app",
 
-    flask: "#",
+    flask: "https://flask-developer-dashboard-portfolio.onrender.com",
   },
 
   project: {
-    documentation: "#",
+    documentation: documentationPDF,
 
-    githubRepository: "#",
+    githubRepository: "https://github.com/charanepuri/ai-interview-coach-react-groq-ai",
   },
 };
